@@ -1,0 +1,127 @@
+/* Gallery Page Styles */
+.header-gallery { background-image: linear-gradient(rgba(26, 43, 76, 0.7), rgba(26, 43, 76, 0.7)), url('../images/gallery_banner.png'); }
+
+.gallery-grid {
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+}
+.gallery-item {
+    height: 320px;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    position: relative;
+}
+.gallery-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.gallery-item:hover .gallery-img {
+    transform: scale(1.05);
+}
+.gallery-overlay {
+    padding: 15px;
+    background: rgba(0,0,0,0.6);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    /* Added hover logic from style.css optionally, but original had it just at bottom or overlay */
+}
+.gallery-title {
+    font-size: 16px;
+    margin: 0;
+    text-align: center;
+    color: white;
+}
+.no-data-msg {
+    text-align: center;
+    width: 100%;
+    grid-column: 1 / -1;
+}
+
+/* Visual Standards Section */
+.standards-wrapper {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+.standards-content {
+    flex: 1;
+}
+.standards-content p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+.standards-features {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.s-feature {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+.s-feature i {
+    width: 50px;
+    height: 50px;
+    background: var(--primary-color);
+    color: var(--accent-color);
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    flex-shrink: 0;
+    box-shadow: 0 5px 15px rgba(26, 43, 76, 0.2);
+}
+.s-feature h4 {
+    font-size: 18px;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+.s-feature p {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+.standards-image {
+    flex: 1;
+}
+.img-collage {
+    position: relative;
+    height: 450px;
+}
+.img-collage img {
+    position: absolute;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease;
+}
+.img-collage .img-1 {
+    width: 70%;
+    top: 0;
+    right: 0;
+    z-index: 1;
+}
+.img-collage .img-2 {
+    width: 65%;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    border: 8px solid white;
+}
+.img-collage img:hover {
+    transform: scale(1.03);
+    z-index: 3;
+}
+
+@media (max-width: 992px) {
+    .standards-wrapper { flex-direction: column; }
+    .img-collage { height: 400px; margin-top: 40px; }
+}

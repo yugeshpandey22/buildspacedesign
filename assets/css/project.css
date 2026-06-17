@@ -1,0 +1,76 @@
+/* Project Page Styles */
+.header-projects { background-image: linear-gradient(rgba(26, 43, 76, 0.7), rgba(26, 43, 76, 0.7)), url('../images/projects_banner.png'); }
+
+.project-no-image {
+    height: 100%;
+    min-height: 250px;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    width: 100%;
+}
+.no-data-msg {
+    text-align: center;
+    width: 100%;
+    grid-column: 1 / -1;
+}
+
+/* Project Excellence Section */
+.excellence-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+.excellence-card {
+    background: #ffffff;
+    padding: 40px 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    transition: all 0.3s ease;
+    border-top: 4px solid transparent;
+}
+.excellence-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    border-top-color: var(--accent-color);
+}
+.exc-icon {
+    width: 80px;
+    height: 80px;
+    background: rgba(26, 43, 76, 0.05);
+    color: var(--primary-color);
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    transition: all 0.3s ease;
+}
+.excellence-card:hover .exc-icon {
+    background: var(--primary-color);
+    color: var(--accent-color);
+    transform: scale(1.1);
+}
+.excellence-card h4 {
+    font-size: 20px;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+.excellence-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+@media (max-width: 992px) {
+    .excellence-grid { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+}
+@media (max-width: 768px) {
+    .excellence-grid { grid-template-columns: 1fr; }
+}

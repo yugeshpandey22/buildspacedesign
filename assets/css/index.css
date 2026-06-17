@@ -1,0 +1,46 @@
+/* Index Page Styles */
+.index-about-img {
+    width: 100%;
+    border-radius: 8px;
+}
+.index-section-title-left {
+    text-align: left;
+}
+.index-section-title-left h2 {
+    padding-bottom: 0;
+}
+.index-service-no-image {
+    height: 100%;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #adb5bd;
+}
+.index-service-meta {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 15px;
+    display: flex;
+    gap: 15px;
+}
+.index-service-meta i {
+    margin-right: 5px;
+}
+.index-margin-top {
+    margin-top: 40px;
+}
+.index-project-no-image {
+    height: 100%;
+    min-height: 250px;
+    background: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    width: 100%;
+}
+.index-contact-btn {
+    font-size: 18px;
+    padding: 15px 40px;
+}
